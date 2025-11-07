@@ -1,4 +1,4 @@
-from flask import Flask, request, jsonify, send_from_directory
+from flask import Flask, request, jsonify, send_from_directory, redirect
 from flask_cors import CORS
 import json
 import os
@@ -10,6 +10,7 @@ DATA_DIR = os.path.dirname(os.path.abspath(__file__))
 QUESTIONS_FILE = os.path.join(DATA_DIR,'..', 'public_test', 'public_test.json')
 VIDEOS_DIR = os.path.join(DATA_DIR, '..', 'public_test', 'videos')
 RESULTS_FILE = os.path.join(DATA_DIR, 'results.json')
+VIDEO_BASE_URL = "https://dl-challenge.zalo.ai/2025/TrafficBuddyHZUTAXF"
 
 @app.route('/api/questions')
 def get_questions():
@@ -18,9 +19,10 @@ def get_questions():
         questions = json.load(f)
     return jsonify(questions["data"])
 
-@app.route('/api/video/<video_name>')
-def get_video(video_name):
-    return send_from_directory(VIDEOS_DIR, video_name)
+@app.route('/api/video/<path:video_path>')
+def get_video(video_path):
+    # return send_from_directory(VIDEOS_DIR, video_name)
+    return redirect(f"{VIDEO_BASE_URL}/{video_path}")
 
 @app.route('/api/answer', methods=['POST'])
 def save_answer():

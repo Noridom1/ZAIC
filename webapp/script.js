@@ -80,7 +80,7 @@ function showQuestion(idx) {
         });
     // Load video if available
     if (q.video_path) {
-        document.getElementById('videoPlayer').src = `/api/video/${q.video_path.split('/').pop()}`;
+        document.getElementById('videoPlayer').src = `/api/video/${q.video_path}`;
     } else {
         document.getElementById('videoPlayer').src = '';
     }
