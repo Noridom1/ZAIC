@@ -1,0 +1,297 @@
+{
+    "107": {
+        "name": "Cấm xe ôtô khách và xe ôtô tải",
+        "description": "Để báo đường cấm xe ô tô chở khách và các loại xe ô tô tải kể cả các loại máy kéo và xe máy chuyên dùng đi qua trừ các xe được ưu tiên theo quy định, đặt biển số P.107 \"Cấm xe ô tô khách và xe ô tô tải\".\n\n<<IMAGE: image102.jpg /IMAGE>>\nHình B.7 - Biển số P.107\n",
+        "type": "Biển cấm"
+    },
+    "107a": {
+        "name": "Cấm xe ôtô khách",
+        "description": "a) Để báo đường cấm ô tô chở khách đi qua trừ các xe ưu tiên theo quy định, đặt biển số P.107a “Cấm xe ô tô khách”. Biển này không cấm xe buýt.\nb) Trường hợp cấm xe khách theo số chỗ ngồi thì sử dụng biển phụ ghi số chỗ ngồi đối với các xe cần cấm hoặc ghi số chỗ ngồi vào biểu tượng xe bằng chữ trắng.\n\n<<IMAGE: image104.jpg /IMAGE>>\nHình B.7a - Biển số P.107a\n",
+        "type": "Biển cấm"
+    },
+    "110a": {
+        "name": "Cấm xe đạp",
+        "description": "a) Để báo đường cấm xe đạp đi qua, đặt biển số P.110a \"Cấm xe đạp\". Biển không có giá trị cấm những người dắt xe đạp.\nb) Để báo đường cấm xe đạp thồ đi qua, đặt biển số P.110b \"Cấm xe đạp thồ\". Biển này không cấm người dắt loại xe này.\n<<IMAGE: image114.jpg /IMAGE>>\n<<TABLE: <table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" class=\"MsoNormalTable\" style=\"width:100.0%;border-collapse:collapse;mso-padding-alt:0cm 0cm 0cm 0cm\" width=\"100%\">\n<tr style=\"mso-yfti-irow:0;mso-yfti-firstrow:yes\">\n<td style=\"width:50.0%;padding:0cm 0cm 0cm 0cm\" width=\"50%\">\n<p align=\"center\" class=\"MsoNormal\" style=\"margin-top:6.0pt;text-align:center;\n  tab-stops:54.9pt;mso-layout-grid-align:none;text-autospace:none\"><span lang=\"EN\" style=\"mso-ansi-language:EN;mso-no-proof:yes\"><!--[if gte vml 1]><v:shape\n   id=\"Picture_x0020_57\" o:spid=\"_x0000_i1756\" type=\"#_x0000_t75\" style='width:75pt;\n   height:67pt;visibility:visible;mso-wrap-style:square'>\n   <v:imagedata src=\"Quy%20chuẩn%20Việt%20Nam-QCVN%2041_2024-BGTVT.fld/image113.png\"\n    o:title=\"\"/>\n  </v:shape><![endif]--><?if !vml?><img height=\"67\" src=\"Quy%20chuẩn%20Việt%20Nam-QCVN%2041_2024-BGTVT.fld/image114.jpg\" v:shapes=\"Picture_x0020_57\" width=\"75\"/><?endif?></span><span lang=\"EN\" style=\"mso-ansi-language:\n  EN\"><o:p></o:p></span></p>\n</td>\n<td style=\"width:50.0%;padding:0cm 0cm 0cm 0cm\" width=\"50%\">\n<p align=\"center\" class=\"MsoNormal\" style=\"margin-top:6.0pt;text-align:center;\n  tab-stops:54.9pt;mso-layout-grid-align:none;text-autospace:none\"><span lang=\"EN\" style=\"mso-ansi-language:EN;mso-no-proof:yes\"><!--[if gte vml 1]><v:shape\n   id=\"Picture_x0020_58\" o:spid=\"_x0000_i1755\" type=\"#_x0000_t75\" style='width:76pt;\n   height:67pt;visibility:visible;mso-wrap-style:square'>\n   <v:imagedata src=\"Quy%20chuẩn%20Việt%20Nam-QCVN%2041_2024-BGTVT.fld/image115.png\"\n    o:title=\"\"/>\n  </v:shape><![endif]--><?if !vml?><img height=\"67\" src=\"Quy%20chuẩn%20Việt%20Nam-QCVN%2041_2024-BGTVT.fld/image116.jpg\" v:shapes=\"Picture_x0020_58\" width=\"76\"/><?endif?></span><span lang=\"EN\" style=\"mso-ansi-language:\n  EN\"><o:p></o:p></span></p>\n</td>\n</tr>\n<tr style=\"mso-yfti-irow:1;mso-yfti-lastrow:yes\">\n<td style=\"width:50.0%;padding:0cm 0cm 0cm 0cm\" width=\"50%\">\n<p align=\"center\" class=\"MsoNormal\" style=\"margin-top:6.0pt;text-align:center;\n  tab-stops:54.9pt;mso-layout-grid-align:none;text-autospace:none\"><b><span lang=\"EN\" style=\"mso-ansi-language:EN\">a) Bi</span></b><b><span lang=\"VI\" style=\"mso-ansi-language:VI\">ển số P.110a</span></b><span lang=\"EN\" style=\"mso-ansi-language:EN\"><o:p></o:p></span></p>\n</td>\n<td style=\"width:50.0%;padding:0cm 0cm 0cm 0cm\" width=\"50%\">\n<p align=\"center\" class=\"MsoNormal\" style=\"margin-top:6.0pt;text-align:center;\n  tab-stops:54.9pt;mso-layout-grid-align:none;text-autospace:none\"><b><span lang=\"EN\" style=\"mso-ansi-language:EN\">b) Bi</span></b><b><span lang=\"VI\" style=\"mso-ansi-language:VI\">ển số P.110b</span></b><span lang=\"EN\" style=\"mso-ansi-language:EN\"><o:p></o:p></span></p>\n</td>\n</tr>\n</table> /TABLE>>\nHình B.10 - Biển số P.110\n",
+        "type": "Biển cấm"
+    },
+    "111a": {
+        "name": "Cấm xe gắn máy",
+        "description": "a) Để báo đường cấm xe gắn máy đi qua, đặt biển số P.111a \"Cấm xe gắn máy\". Biển không có giá trị đối với xe đạp.\nb) Để báo đường cấm xe ba bánh loại có động cơ như xe lam, xe xích lô máy, xe lôi máy, v.v... đặt biển số P.111b hoặc P.111c \"Cấm xe ba bánh loại có động cơ\".\nc) Để báo đường cấm xe ba bánh loại không có động cơ như xe xích lô, xe lôi đạp, v.v... đặt biển số P. 111d \"Cấm xe ba bánh loại không có động cơ\".\n\n<<IMAGE: image118.jpg /IMAGE>>\nHình B.11 - Biển số P.111\n",
+        "type": "Biển cấm"
+    },
+    "111a 111b": {
+        "name": "Cấm xe gắn máy và xe ba bánh động cơ",
+        "description": "Cấm cả xe gắn máy (111a) và xe ba bánh động cơ (111b) đi qua.",
+        "type": "Biển cấm"
+    },
+    "112": {
+        "name": "Cấm người đi bộ",
+        "description": "Để báo đường cấm người đi bộ qua lại, đặt biển số P.112 \"Cấm người đi bộ\".\n\n<<IMAGE: image120.jpg /IMAGE>>\nHình B.12 - Biển số P.112\n",
+        "type": "Biển cấm"
+    },
+    "117": {
+        "name": "Hạn chế chiều cao",
+        "description": "a) Để báo hạn chế chiều cao của xe, đặt biển số P.117 \"Hạn chế chiều cao\".\nb) Biển số P.117 có hiệu lực cấm các xe (cơ giới và thô sơ) có chiều cao vượt quá trị số ghi trên biển đi qua, kể cả các xe được ưu tiên theo quy định (chiều cao tính từ mặt đường, mặt cầu đến điểm cao nhất của xe hoặc hàng).\nc) Trị số ghi trên biển là khoảng cách từ điểm cao nhất của mặt đường đến điểm thấp nhất của chướng ngại vật vượt trên đường (chiều cao tĩnh không) trừ đi 0,5 m. Cho phép làm tròn số đến 0,1 m theo hướng điều chỉnh tăng (ví dụ: chiều cao thực là 4,65 m; trị số ghi trên biển là: 4,65 - 0,5 = 4,15 làm tròn = 4,2 m).\nd) Tất cả những vị trí trên đường có chiều cao tĩnh không dưới 4,75 m, đặt biển số P.117 và biển số W.239b. Trường hợp các vị trí có chiều cao tĩnh không từ 4,75 m đến 5,5 m và các vị trí tĩnh không giới hạn trên đường dân sinh (cống, hầm chui dân sinh, ...), chỉ cần đặt biển số W.239b để cảnh báo chiều cao tĩnh không thực tế của các điểm bị hạn chế. Đối với các vị trí có chiều cao tĩnh không trên 5,5 m, không cần đặt biển báo.\n\n<<IMAGE: image130.jpg /IMAGE>>\nHình B.17 - Biển số P.117\n",
+        "type": "Biển cấm"
+    },
+    "123a": {
+        "name": "Cấm rẽ trái",
+        "description": "a) Để báo cấm rẽ trái hoặc rẽ phải (theo hướng mũi tên chỉ) ở những vị trí đường giao nhau, đặt biển số P.123a \"Cấm rẽ trái\" hoặc biển số P.123b \"Cấm rẽ phải\". Biển không có giá trị cấm quay đầu xe.\nb) Biển có hiệu lực cấm các loại xe (cơ giới và thô sơ) rẽ sang phía trái hoặc phía phải trừ các xe được ưu tiên theo quy định.\nc) Trước khi đặt biển cấm rẽ, có thể đặt biển chỉ dẫn hướng đi thích hợp.\n\n<<IMAGE: image140.jpg /IMAGE>>\nHình B.23 - Biển số P.123\n",
+        "type": "Biển cấm"
+    },
+    "123b": {
+        "name": "Cấm rẽ phải",
+        "description": "a) Để báo cấm rẽ trái hoặc rẽ phải (theo hướng mũi tên chỉ) ở những vị trí đường giao nhau, đặt biển số P.123a \"Cấm rẽ trái\" hoặc biển số P.123b \"Cấm rẽ phải\". Biển không có giá trị cấm quay đầu xe.\nb) Biển có hiệu lực cấm các loại xe (cơ giới và thô sơ) rẽ sang phía trái hoặc phía phải trừ các xe được ưu tiên theo quy định.\nc) Trước khi đặt biển cấm rẽ, có thể đặt biển chỉ dẫn hướng đi thích hợp.\n\n<<IMAGE: image140.jpg /IMAGE>>\nHình B.23 - Biển số P.123\n",
+        "type": "Biển cấm"
+    },
+    "124a1": {
+        "name": "Cấm quay đầu xe",
+        "description": "Cấm các loại xe quay đầu.",
+        "type": "Biển cấm"
+    },
+    "124b1": {
+        "name": "Cấm ô tô quay đầu xe",
+        "description": "Cấm xe ô tô quay đầu.",
+        "type": "Biển cấm"
+    },
+    "124c": {
+        "name": "Cấm rẽ trái và quay đầu xe",
+        "description": "a) Để báo cấm các loại xe quay đầu (theo kiểu chữ U), đặt biển số P.124a \"Cấm quay đầu xe\". Chiều mũi tên phù hợp với chiều cấm quay đầu xe.\nb) Để báo cấm xe ô tô quay đầu (theo kiểu chữ U), đặt biển số P.124b \"Cấm ô tô quay đầu xe\". Chiều mũi tên phù hợp với chiều cấm xe ô tô quay đầu.\nc) Để báo cấm các loại xe rẽ trái đồng thời cấm quay đầu, đặt biển số P.124c “Cấm rẽ trái và quay đầu xe”.\nd) Để báo cấm các loại xe rẽ phải đồng thời cấm quay đầu, đặt biển số P.124d “Cấm rẽ phải và quay đầu xe”.\ne) Để báo cấm xe ô tô rẽ trái và đồng thời cấm quay đầu, đặt biển số P.124e “Cấm ô tô rẽ trái và quay đầu xe”.\nf) Để báo cấm xe ô tô rẽ phải và đồng thời cấm quay đầu, đặt biển số P.124f “Cấm ô tô rẽ phải và quay đầu xe”.\ng) Biển số P.124a có hiệu lực cấm các loại xe (cơ giới và thô sơ) và biển số P.124b có hiệu lực cấm xe ô tô và xe máy 3 bánh (side car) quay đầu (theo kiểu chữ U) trừ các xe được ưu tiên theo quy định.\nBiển không có giá trị cấm rẽ trái để đi sang hướng đường khác.\nh) Nếu đặt biển \"Cấm quay đầu xe\" hay biển \"Cấm ô tô quay đầu xe\" ở một đoạn đường không phải là nơi đường giao nhau thì vị trí bắt đầu cấm, dùng biển số S.503d \"Hướng tác dụng của biển\" đặt bên dưới biển chính.\n\n<<IMAGE: image142.jpg /IMAGE>>\nHình B.24- Biển số P.124\n",
+        "type": "Biển cấm"
+    },
+    "124e": {
+        "name": "Cấm ô tô rẽ trái và quay đầu xe",
+        "description": "a) Để báo cấm các loại xe quay đầu (theo kiểu chữ U), đặt biển số P.124a \"Cấm quay đầu xe\". Chiều mũi tên phù hợp với chiều cấm quay đầu xe.\nb) Để báo cấm xe ô tô quay đầu (theo kiểu chữ U), đặt biển số P.124b \"Cấm ô tô quay đầu xe\". Chiều mũi tên phù hợp với chiều cấm xe ô tô quay đầu.\nc) Để báo cấm các loại xe rẽ trái đồng thời cấm quay đầu, đặt biển số P.124c “Cấm rẽ trái và quay đầu xe”.\nd) Để báo cấm các loại xe rẽ phải đồng thời cấm quay đầu, đặt biển số P.124d “Cấm rẽ phải và quay đầu xe”.\ne) Để báo cấm xe ô tô rẽ trái và đồng thời cấm quay đầu, đặt biển số P.124e “Cấm ô tô rẽ trái và quay đầu xe”.\nf) Để báo cấm xe ô tô rẽ phải và đồng thời cấm quay đầu, đặt biển số P.124f “Cấm ô tô rẽ phải và quay đầu xe”.\ng) Biển số P.124a có hiệu lực cấm các loại xe (cơ giới và thô sơ) và biển số P.124b có hiệu lực cấm xe ô tô và xe máy 3 bánh (side car) quay đầu (theo kiểu chữ U) trừ các xe được ưu tiên theo quy định.\nBiển không có giá trị cấm rẽ trái để đi sang hướng đường khác.\nh) Nếu đặt biển \"Cấm quay đầu xe\" hay biển \"Cấm ô tô quay đầu xe\" ở một đoạn đường không phải là nơi đường giao nhau thì vị trí bắt đầu cấm, dùng biển số S.503d \"Hướng tác dụng của biển\" đặt bên dưới biển chính.\n\n<<IMAGE: image142.jpg /IMAGE>>\nHình B.24- Biển số P.124\n",
+        "type": "Biển cấm"
+    },
+    "125": {
+        "name": "Cấm vượt",
+        "description": "a) Để báo cấm các loại xe cơ giới vượt nhau, đặt biển số P.125 \"Cấm vượt\".\nb) Biển có hiệu lực cấm tất cả các loại xe cơ giới vượt nhau (kể cả xe được ưu tiên theo quy định) nhưng được phép vượt xe máy 2 bánh, xe gắn máy.\nc) Biển hết hiệu lực cấm khi có biển số P.133 \"Hết cấm vượt\" hoặc đến vị trí đặt biển số P. 135 \"Hết tất cả các lệnh cấm\" nếu đồng thời có nhiều biển cấm khác hết tác dụng.\n\n<<IMAGE: image144.jpg /IMAGE>>\nHình B.25- Biển số P.125\n",
+        "type": "Biển cấm"
+    },
+    "127-40": {
+        "name": "Tốc độ tối đa cho phép 40 km/h",
+        "description": "Tốc độ tối đa cho phép là 40 km/h.",
+        "type": "Biển cấm"
+    },
+    "127-50": {
+        "name": "Tốc độ tối đa cho phép 50 km/h",
+        "description": "Tốc độ tối đa cho phép là 50 km/h.",
+        "type": "Biển cấm"
+    },
+    "127-60": {
+        "name": "Tốc độ tối đa cho phép 60 km/h",
+        "description": "Tốc độ tối đa cho phép là 60 km/h.",
+        "type": "Biển cấm"
+    },
+    "127-80": {
+        "name": "Tốc độ tối đa cho phép 80 km/h",
+        "description": "Tốc độ tối đa cho phép là 80 km/h.",
+        "type": "Biển cấm"
+    },
+    "128": {
+        "name": "Cấm sử dụng còi",
+        "description": "a) Để báo cấm các loại xe sử dụng còi, đặt biển số P.128 \"Cấm sử dụng còi\".\nb) Chiều dài có hiệu lực của biển cấm sử dụng còi được báo bằng biển số S.501 \"Phạm vi tác dụng của biển\" đặt dưới biển chính (hoặc từ vị trí đặt biển đến vị trí đặt biển số DP.135 \"Hết tất cả các lệnh cấm\" nếu đồng thời có nhiều biển cấm khác hết tác dụng).\n\n<<IMAGE: image162.jpg /IMAGE>>\nHình B.28 - Biển số P.128\n",
+        "type": "Biển cấm"
+    },
+    "130": {
+        "name": "Cấm dừng xe và đỗ xe",
+        "description": "a) Để báo nơi cấm dừng xe và đỗ xe, đặt biển số P.130 \"Cấm dừng xe và đỗ xe\".\nBiển có hiệu lực cấm các loại xe cơ giới dừng và đỗ ở phía đường có đặt biển trừ các xe được ưu tiên theo quy định. Đối với các loại xe ô tô buýt chạy theo hành trình quy định được hướng dẫn vị trí dừng thích hợp.\nb) Hiệu lực cấm của biển bắt đầu từ vị trí đặt biển đến nơi đường giao nhau hoặc đến vị trí quy định đỗ xe, dừng xe (hoặc đến vị trí đặt biển số DP.135 \"Hết tất cả các lệnh cấm\" nếu đồng thời có nhiều biển cấm khác hết tác dụng). Nếu cần thể hiện đặc biệt thì vị trí bắt đầu cấm phải dùng biển số S.503f và vị trí kết thúc, dùng biển số S.503d \"Hướng tác dụng của biển\" đặt bên dưới biển chính.\nc) Trong trường hợp chỉ cấm dừng, đỗ xe vào thời gian nhất định thì dùng biển số S.508 (a, b).\nd) Trong phạm vi có hiệu lực của biển, nếu có chỗ mở dải phân cách cho phép xe quay đầu thì cần đặt thêm biển số P.130 nhắc lại.\n\n<<IMAGE: image166.jpg /IMAGE>>\nHình B.30- Biển số P.130\n",
+        "type": "Biển cấm"
+    },
+    "131a": {
+        "name": "Cấm đỗ xe",
+        "description": "Báo nơi cấm đỗ xe ở phía đường có đặt biển.",
+        "type": "Biển cấm"
+    },
+    "131b": {
+        "name": "Cấm đỗ xe ngày lẻ",
+        "description": "Báo nơi cấm đỗ xe vào các ngày lẻ trong tháng.",
+        "type": "131b"
+    },
+    "131c": {
+        "name": "Cấm đỗ xe ngày chẵn",
+        "description": "Báo nơi cấm đỗ xe vào các ngày chẵn trong tháng.",
+        "type": "131b"
+    },
+    "137": {
+        "name": "Cấm rẽ trái, rẽ phải",
+        "description": "Các ngả đường phía trước cấm tất cả các loại xe (trừ xe ưu tiên theo qui định) rẽ trái hay rẽ phải, đặt biển số P.137 \"Cấm rẽ trái, rẽ phải\". Biển được đặt ở vị trí ngay trước nút giao của đường cấm rẽ phải, rẽ trái. Nếu có quy định cấm về thời gian hoặc loại xe thì sử dụng biển báo phụ thời gian hoặc hình vẽ loại xe cấm.\n- Vạch chéo màu đỏ đè lên mũi tên màu đen\n\n<<IMAGE: image180.jpg /IMAGE>>\nHình B.37- Biển số P.137\n",
+        "type": "Biển cấm"
+    },
+    "201a": {
+        "name": "Chỗ ngoặt nguy hiểm vòng bên trái",
+        "description": "Báo trước sắp đến một chỗ ngoặt nguy hiểm phía bên trái.",
+        "type": "Biển cảnh báo"
+    },
+    "201b": {
+        "name": "Chỗ ngoặt nguy hiểm vòng bên phải",
+        "description": "Báo trước sắp đến một chỗ ngoặt nguy hiểm phía bên phải.",
+        "type": "Biển cảnh báo"
+    },
+    "202a": {
+        "name": "Nhiều chỗ ngoặt nguy hiểm liên tiếp, ngoặt đầu tiên bên trái",
+        "description": "Báo trước sắp đến nhiều chỗ ngoặt nguy hiểm liên tiếp, chỗ ngoặt đầu tiên bên trái.",
+        "type": "Biển cảnh báo"
+    },
+    "202b": {
+        "name": "Nhiều chỗ ngoặt nguy hiểm liên tiếp, ngoặt đầu tiên bên phải",
+        "description": "Báo trước sắp đến nhiều chỗ ngoặt nguy hiểm liên tiếp, chỗ ngoặt đầu tiên bên phải.",
+        "type": "Biển cảnh báo"
+    },
+    "205": {
+        "name": "Đường giao nhau",
+        "description": "Để báo trước sắp đến nơi giao nhau cùng mức của các tuyến đường cùng cấp (không có đường nào ưu tiên) trên cùng một mặt bằng, đặt biển số W.205(a,b,c,d,e) \"Đường giao nhau\". Biển được đặt trước nơi đường giao nhau ở ngoài phạm vi nội thành, nội thị là chủ yếu. Trong nội thành, nội thị có thể châm chước không đặt biển này.\n\n<<IMAGE: image198.jpg /IMAGE>>\nHình C.5 - Biển số W.205\n",
+        "type": "Biển cảnh báo"
+    },
+    "207": {
+        "name": "Giao nhau với đường không ưu tiên (đường nhánh)",
+        "description": "a) Trên đường ưu tiên, để báo trước sắp đến nơi giao nhau với đường không ưu tiên, đặt biển số W.207 (a,b,c,d,e,f,g,h,i,k,l). Tùy theo hình dạng nơi giao nhau và hướng đường ưu tiên hay không ưu tiên để chọn kiểu biển hoặc vẽ hình dạng hình vẽ cho phù hợp với thực tế nút giao. Tại chỗ đường giao với các ngõ, ngách, hẻm hoặc tương tự, tùy theo điều kiện giao thông có thể xem xét sử dụng biển số W.207 khi cần thiết.\nb) Biển số W.207(a,b,c,d,e,f,g,h,i,k,l) được đặt trước nơi đường giao nhau ở ngoài phạm vi nội thành, nội thị là chính (trong nội thành, nội thị tùy theo điều kiện thực tế để sử dụng biển cho phù hợp). Các xe đi trên đường có đặt biển này được quyền ưu tiên qua nơi giao nhau, chỉ phải nhường đường cho các loại xe được quyền ưu tiên theo quy định.\nc) Trên tất cả các nhánh đường giao với đoạn đường ưu tiên (đoạn đường nằm giữa biển số I.401 và biển số I.402) ở nơi đường giao nhau, đặt biển số W.208 \"Giao nhau với đường ưu tiên\".\nd) Khi đường ưu tiên giao với nhiều đường không ưu tiên liên tiếp với mật độ lớn thì sử dụng biển số W.207d hoặc biển số W.207e kết hợp với sử dụng biển phụ để xác định phạm vi tác dụng của biển (phạm vi đoạn đường giao với nhiều đường không ưu tiên liên tiếp). Trong phạm vi tác dụng của biển số W.207d và W.207e, không cần thiết phải đặt các biển số W.207 khác.\n\n<<IMAGE: image202.jpg /IMAGE>>\nHình C.7 - Biển số W.207(a,b,c,d,e)\n\n<<IMAGE: image204.jpg /IMAGE>>\nHình C.8 - Biển số W.207(f,g,h)\n\n<<IMAGE: image206.jpg /IMAGE>>\nHình C.9 - Biển số W.207 (i,k,l)\n",
+        "type": "Biển cảnh báo"
+    },
+    "208": {
+        "name": "Giao nhau với đường ưu tiên (đường chính)",
+        "description": "a) Trên đường không ưu tiên, để báo trước sắp đến nơi giao nhau với đường ưu tiên, đặt biển số W.208 \"Giao nhau với đường ưu tiên\". Trong nội thành, nội thị có thể không đặt biển này.\nb) Các xe đi trên đường có đặt biển số W.208 phải nhường đường cho xe đi trên đường ưu tiên khi qua nơi giao nhau (trừ các loại xe được quyền ưu tiên theo quy định).\nc) Bên dưới biển số W.208, có thể đặt biển số S.506b \"Hướng đường ưu tiên\" nếu ở nơi đường giao nhau đường ưu tiên thay đổi hướng (rẽ ngoặt).\nd) Trường hợp đặt biển số W.208 ở trong khu đông dân cư, biển được đặt trực tiếp trước vị trí giao nhau với đường ưu tiên. Ở ngoài khu đông dân cư, tùy theo đặt xa hay gần mà có thêm biển số S.502 \"Khoảng cách đến đối tượng báo hiệu\".\n\n<<IMAGE: image208.jpg /IMAGE>>\nHình C.10 - Biển số W.208\n",
+        "type": "Biển cảnh báo"
+    },
+    "221b": {
+        "name": "Đường có gờ giảm tốc",
+        "description": "Báo trước sắp đến đoạn đường có gờ giảm tốc.",
+        "type": "Biển cảnh báo"
+    },
+    "224": {
+        "name": "Đường người đi bộ cắt ngang",
+        "description": "a) Để báo trước sắp tới phần đường dành cho người đi bộ sang qua đường, đặt biển số W.224 \"Đường người đi bộ cắt ngang\". Gặp biển này các xe phải giảm tốc độ, nhường ưu tiên cho người đi bộ và chỉ được chạy xe khi không gây nguy hiểm cho người đi bộ.\nb) Phần đường dành cho người đi bộ cắt ngang tại nơi đường giao nhau, trong nội thành, nội thị nơi người qua lại nhiều phải được sơn kẻ vạch đường dành cho người đi bộ.\nc) Không cần phải đặt biển này tại các đoạn đường qua khu đông dân cư nếu người tham gia giao thông dễ thấy được phần đường sang ngang của người đi bộ, khi tốc độ hạn chế tối đa dưới 50 km/h hoặc tại vị trí này có hệ thống đèn điều khiển giao thông.\n\n<<IMAGE: image240.jpg /IMAGE>>\nHình C.26 - Biển số W.224\n",
+        "type": "Biển cảnh báo"
+    },
+    "225": {
+        "name": "Trẻ em",
+        "description": "a) Để báo trước là gần đến đoạn đường thường có trẻ em đi ngang qua hoặc tụ tập trên đường như ở vườn trẻ, trường học, câu lạc bộ, đặt biển số W.225 \"Trẻ em\".\nb) Chiều dài của đoạn đường này được chỉ dẫn bằng biển số S.501 \"Phạm vi tác dụng của biển\" đặt bên dưới biển chính.\nc) Gặp biển này, người tham gia giao thông phải đi chậm và thận trọng đề phòng khả năng xuất hiện và di chuyển bất ngờ của trẻ em trên mặt đường.\n\n<<IMAGE: image242.jpg /IMAGE>>\nHình C.27 - Biển số W.225\n",
+        "type": "Biển cảnh báo"
+    },
+    "227": {
+        "name": "Công trường",
+        "description": "Để báo trước gần tới đoạn đường đang tiến hành thi công sửa chữa, cải tạo, nâng cấp có người và máy móc đang làm việc trên mặt đường, đặt biển số W.227 báo hiệu \"Công trường\". Khi gặp biển báo này tốc độ xe chạy phải giảm cho thích hợp, không gây nguy hiểm cho người và máy móc trên đoạn đường đó.\n\n<<IMAGE: image246.jpg /IMAGE>>\nHình C.29 - Biển số W.227\n",
+        "type": "Biển cảnh báo"
+    },
+    "245a": {
+        "name": "Đi chậm",
+        "description": "Nhắc nhở người lái xe giảm tốc độ.",
+        "type": "Biển cảnh báo"
+    },
+    "301a": {
+        "name": "Hướng đi thẳng phải theo",
+        "description": "Các xe chỉ được đi thẳng.",
+        "type": "Biển hiệu lệnh"
+    },
+    "301b": {
+        "name": "Hướng đi phải theo (rẽ phải)",
+        "description": "Các xe chỉ được rẽ phải.",
+        "type": "Biển hiệu lệnh"
+    },
+    "301c": {
+        "name": "Hướng đi phải theo (rẽ trái)",
+        "description": "Các xe chỉ được rẽ trái.",
+        "type": "Biển hiệu lệnh"
+    },
+    "302a": {
+        "name": "Hướng phải đi vòng chướng ngại vật (bên phải)",
+        "description": "Báo các loại xe phải đi vòng chướng ngại vật về phía bên phải.",
+        "type": "Biển hiệu lệnh"
+    },
+    "302b": {
+        "name": "Hướng phải đi vòng chướng ngại vật (bên trái)",
+        "description": "Báo các loại xe phải đi vòng chướng ngại vật về phía bên trái.",
+        "type": "Biển hiệu lệnh"
+    },
+    "303": {
+        "name": "D.3  Biển số R. 303 \"Nơi giao nhau chạy theo vòng xuyến\"",
+        "description": "a) Để báo cho các loại xe (thô sơ và cơ giới) phải chạy vòng theo đảo an toàn ở nơi đường giao nhau phải đặt biển số R.303 \"Nơi giao nhau chạy theo vòng xuyến\".\nb) Biển có hiệu lực bắt buộc các loại xe muốn chuyển hướng phải chạy vòng theo đảo an toàn theo hướng mũi tên.\n\n<<IMAGE: image300.jpg /IMAGE>>\nHình D.5 - Biển số R.303\n",
+        "type": "Biển hiệu lệnh"
+    },
+    "407a": {
+        "name": "Đường một chiều",
+        "description": "Báo hiệu đường một chiều.",
+        "type": "Biển chỉ dẫn"
+    },
+    "408": {
+        "name": "Nơi đỗ xe",
+        "description": "a) Để chỉ dẫn những nơi được phép đỗ xe, những bãi đỗ xe, bến xe, v.v..., đặt biển số I.408 \"Nơi đỗ xe\".\nb) Chiều dài nơi đỗ xe có thể được xác định giới hạn bằng vạch kẻ trên mặt đường hoặc bãi đỗ có hình dáng rõ ràng. Phạm vi quy định đỗ xe sẽ hết hiệu lực 10 m trước khi đến nơi đường giao nhau tiếp theo; khi cần thiết, có thể đặt thêm biển phụ chỉ hiệu lực của vùng cho phép đỗ xe.\n\n<<IMAGE: image356.jpg /IMAGE>>\nHình E.8 - Biển số I.408\n",
+        "type": "Biển chỉ dẫn"
+    },
+    "409": {
+        "name": "Chỗ quay xe",
+        "description": "a) Để chỉ dẫn vị trí được phép quay đầu xe, đặt biển số I.409 \"Chỗ quay xe\".\nb) Bên dưới biển số I.409 có thể đặt biển số S.502 \"Khoảng cách đến đối tượng báo hiệu\".\n\n<<IMAGE: image360.jpg /IMAGE>>\n",
+        "type": "Biển chỉ dẫn"
+    },
+    "415a": {
+        "name": "D.16  Biển số R.415 “Biển gộp làn đường theo phương tiện” và “Kết thúc làn đường theo phương tiện”",
+        "description": "Số hiệu biển này không có trong quy chuẩn, có thể là biển địa phương hoặc đặc thù.",
+        "type": "Biển hiệu lệnh"
+    },
+    "423b": {
+        "name": "Vị trí người đi bộ sang ngang",
+        "description": "Báo hiệu điểm dừng xe buýt.",
+        "type": "Biển chỉ dẫn"
+    },
+    "425": {
+        "name": "Bệnh viện",
+        "description": "a) Để chỉ dẫn sắp đến cơ sở điều trị bệnh ở gần đường như bệnh viện, bệnh xá, trạm xá v.v... đặt biển số I.425 \"Bệnh viện\".\nb) Gặp biển này người tham gia giao thông đi chậm, chú ý quan sát và không sử dụng còi.\n\n<<IMAGE: image392.jpg /IMAGE>>\nHình E.26 - Biển số I.425\n",
+        "type": "Biển chỉ dẫn"
+    },
+    "434a": {
+        "name": "Bến xe buýt",
+        "description": "Để chỉ dẫn chỗ dừng đỗ xe buýt cho khách lên xuống, đặt biển số I.434a, \"Bến xe buýt\". Biển số I.434a được bố trí kết hợp với biển phụ để chỉ dẫn các thông tin về số hiệu tuyến, tên tuyến, điểm đầu, điểm cuối và lộ trình tuyến xe buýt. Biển phụ có thể bố trí liền kề với biển số I.434a hoặc trong khu vực đón trả khách.\nTrong trường hợp chỗ dừng đỗ xe buýt không phải là bến xe theo các quy định hiện hành thì thay chữ “Bến xe buýt” trên biển thành chữ “Điểm dừng xe buýt”.\nTrong trường hợp chỗ dừng đỗ dùng để đón trả khách tuyến cố định thì thay chữ “Bến xe buýt” thành chữ “Điểm đón trả khách tuyến cố định” và bỏ chữ “BUS STOP” trên biển.\nTrong trường hợp để báo điểm dừng xe của các loại xe khác thì sử dụng hình vẽ loại xe và dòng chữ tương ứng (ví dụ, “Điểm dừng xe taxi”,...).\n\n<<IMAGE: image416.jpg /IMAGE>>\nHình E.36 - Biển số I.434a\n",
+        "type": "Biển chỉ dẫn"
+    },
+    "I.414": {
+        "name": "Chỉ hướng đường",
+        "description": "Ở các nơi đường bộ giao nhau, đặt biển số I.414(a.b.c.d),\"Chỉ hướng đường\" để chỉ dẫn hướng đường đến các địa danh, khu dân cư. Trên biển cần chỉ dẫn cả số hiệu (tên) đường và cự ly (làm tròn đến kilômét; nếu cự ly < 1,0 km thì làm tròn đến 100m):\n- Biển số I.414(a,b) đặt ở nơi đường đường bộ giao nhau và chỉ có một địa danh và khu dân cư trên hướng đường cần phải chỉ dẫn.\n- Biển số I.414(c,d) đặt ở nơi đường đường bộ giao nhau có từ hai địa danh, khu dân cư cần phải chỉ dẫn trên biển. Địa danh xa hơn phải viết bên dưới.\n- Hình vẽ phác họa chỉ hướng đường trên biển phải phù hợp (đồng dạng) với các hướng đường trên thực tế. Chữ và số viết tùy theo kích thước biến và số ký tự để căn chỉnh cho phù hợp, đảm bảo rõ ràng, mỹ quan; khuyến khích sử dụng cỡ chữ lớn.\n\n<<IMAGE: image366.jpg /IMAGE>>\nHình E.14 - Biển số I.414\n",
+        "type": "Biển chỉ dẫn"
+    },
+    "I.424": {
+        "name": "Cầu vượt qua đường cho người đi bộ",
+        "description": "Để chỉ dẫn cho người đi bộ sử dụng cầu vượt qua đường, đặt biển số I.424(a,b) \"Cầu vượt qua đường cho người đi bộ\". Tùy hướng thực tế của người đi bộ qua đường mà sử dụng biển số I.424a hoặc biển số I.424b cho phù hợp.\nKhi người đi bộ dễ dàng nhận biết cầu vượt qua đường cho người đi bộ thì có thể không cần sử dụng biển số I.424(a,b).\n\n<<IMAGE: image388.jpg /IMAGE>>\nHình E.24 - Biển số I.424\n \n",
+        "type": "Biển chỉ dẫn"
+    },
+    "P.101": {
+        "name": "Đường cấm",
+        "description": "a) Để báo đường cấm các loại phương tiện đi lại cả hai hướng, trừ các xe được ưu tiên theo quy định, đặt biển số P.101 “Đường cấm”.\nb) Nếu đường cấm vì lý do đường, cầu bị tắc thì biển cấm đặt ở giữa phần xe chạy kèm theo có hàng rào chắn ngang trước phần xe chạy như quy định ở Điều 77, các xe được ưu tiên cũng không được phép đi vào.\nc) Nếu đường cấm cả người đi bộ, đặt thêm biển số P.112 “Cấm người đi bộ” (ở trong khu đông dân cư) hoặc kéo dài hàng rào chắn ngang suốt cả nền đường (ở ngoài khu đông dân cư).\nd) Nếu đường cấm vì những lý do khác nhưng cầu, đường vẫn sử dụng được thì biển đặt ở giữa đường nhưng không đặt hàng rào chắn.\ne) Nếu phần xe chạy quá hẹp, biển đặt ở giữa phần xe chạy sẽ làm cản trở những xe được phép ra vào đường cấm thì đặt biển ở mép phần xe chạy.\n\n<<IMAGE: image090.jpg /IMAGE>>\nHình B.1 - Biển số P.101\n",
+        "type": "Biển cấm"
+    },
+    "P.102": {
+        "name": "Cấm đi ngược chiều",
+        "description": "a) Để báo đường cấm các loại xe (cơ giới và thô sơ) đi vào theo chiều đặt biển, trừ các xe được ưu tiên theo quy định, đặt biển số P.102 “Cấm đi ngược chiều”. Người đi bộ được phép đi trên vỉa hè hoặc lề đường.\nb) Chiều đi ngược lại với chiều đặt biển P.102 là lối đi thuận chiều, các loại xe được phép đi do đó phải đặt biển chỉ dẫn số I.407a hoặc đặt biển số R.302 a, hoặc R.302 b ở đầu dải phân cách.\n\n<<IMAGE: image092.jpg /IMAGE>>\nHình B.2 - Biển số P.102\n",
+        "type": "Biển cấm"
+    },
+    "P.103a": {
+        "name": "Cấm xe ôtô",
+        "description": "a) Để báo đường cấm các loại xe cơ giới kể cả xe máy 3 bánh có thùng đi qua, trừ xe máy 2 bánh, xe gắn máy và các xe được ưu tiên theo quy định, đặt biển số P.103a “Cấm xe ôtô”\nNếu đường cấm vì lý do đường, cầu bị yếu, có thể đặt hàng rào chắn hay chướng ngại vật trong phần đường xe chạy.\nb) Để báo đường cấm các loại xe cơ giới kể cả xe máy 3 bánh có thùng rẽ phải hay rẽ trái, trừ xe máy 2 bánh, xe gắn máy và các xe được ưu tiên theo quy định, đặt biển số P.103b “Cấm xe ô tô rẽ phải” hay biển số P.103c “Cấm xe ô tô rẽ trái”.\n\n<<IMAGE: image094.jpg /IMAGE>>\nHình B.3 - Biển số P.103\n",
+        "type": "Biển cấm"
+    },
+    "P.103b": {
+        "name": "Cấm xe ôtô rẽ phải",
+        "description": "a) Để báo đường cấm các loại xe cơ giới kể cả xe máy 3 bánh có thùng đi qua, trừ xe máy 2 bánh, xe gắn máy và các xe được ưu tiên theo quy định, đặt biển số P.103a “Cấm xe ôtô”\nNếu đường cấm vì lý do đường, cầu bị yếu, có thể đặt hàng rào chắn hay chướng ngại vật trong phần đường xe chạy.\nb) Để báo đường cấm các loại xe cơ giới kể cả xe máy 3 bánh có thùng rẽ phải hay rẽ trái, trừ xe máy 2 bánh, xe gắn máy và các xe được ưu tiên theo quy định, đặt biển số P.103b “Cấm xe ô tô rẽ phải” hay biển số P.103c “Cấm xe ô tô rẽ trái”.\n\n<<IMAGE: image094.jpg /IMAGE>>\nHình B.3 - Biển số P.103\n",
+        "type": "Biển cấm"
+    },
+    "P.103c": {
+        "name": "Cấm xe ôtô rẽ trái",
+        "description": "a) Để báo đường cấm các loại xe cơ giới kể cả xe máy 3 bánh có thùng đi qua, trừ xe máy 2 bánh, xe gắn máy và các xe được ưu tiên theo quy định, đặt biển số P.103a “Cấm xe ôtô”\nNếu đường cấm vì lý do đường, cầu bị yếu, có thể đặt hàng rào chắn hay chướng ngại vật trong phần đường xe chạy.\nb) Để báo đường cấm các loại xe cơ giới kể cả xe máy 3 bánh có thùng rẽ phải hay rẽ trái, trừ xe máy 2 bánh, xe gắn máy và các xe được ưu tiên theo quy định, đặt biển số P.103b “Cấm xe ô tô rẽ phải” hay biển số P.103c “Cấm xe ô tô rẽ trái”.\n\n<<IMAGE: image094.jpg /IMAGE>>\nHình B.3 - Biển số P.103\n",
+        "type": "Biển cấm"
+    },
+    "P.106a": {
+        "name": "Cấm xe ô tô tải",
+        "description": "Báo đường cấm các loại xe ô tô tải.",
+        "type": "Biển cấm"
+    },
+    "P.106b": {
+        "name": "Biển có hiệu lực cấm các xe ô tô tải có khối lượng chuyên chở lớn hơn giá trị chữ số ghi trong biển",
+        "description": "Báo đường cấm các loại xe ô tô tải có khối lượng chuyên chở vượt quá con số ghi trên biển.",
+        "type": "Biển cấm"
+    },
+    "R.411": {
+        "name": "Hướng đi trên mỗi làn đường phải theo",
+        "description": "a) Để báo hiệu cho người tham gia giao thông biết số lượng làn đường trên mặt đường và hướng đi trên mỗi làn đường theo vạch kẻ đường, đặt biển số R.411 \"Hướng đi trên mỗi làn đường theo vạch kẻ đường\". Biển sử dụng phối hợp với vạch kẻ đường (loại vạch 9.3: vạch mũi tên chỉ hướng trên mặt đường). Tùy theo tình hình thực tế về số lượng làn đường và hướng đi trên mỗi làn đường mà có ký hiệu phù hợp. Biển có tác dụng bắt buộc người tham gia giao thông phải đi đúng làn đường đã được chỉ dẫn hướng phù hợp với hành trình của xe.\nChú ý: số làn đường và hướng mũi tên tùy theo yêu cầu chỉ dẫn thực tế mà vẽ cho phù hợp. Hình trên biển số R.411 chỉ là một trường hợp.\n\n<<IMAGE: image322.jpg /IMAGE>>\nHình D.15 - Biển số R.411\n",
+        "type": "Biển hiệu lệnh"
+    }
+}

@@ -1,34 +1,56 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <title>Traffic Buddy QA</title>
     <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
-<div class="container" width="2048">
-    <div class="left">
-        <video id="videoPlayer" width="720" controls></video>
-    </div>
-    <div class="right">
-    <div id="completedCounter">Completed: 0/0</div>
-    <button id="toggleListBtn" style="float:right; margin-bottom:8px;">Show Question List</button>
-    <div id="questionListContainer" style="display:none;"></div>
-        <div id="questionBox"></div>
-        <div id="choicesBox"></div>
-        <div class="actions">
-            <button id="backBtn">Back</button>
-            <button id="submitBtn">Submit</button>
-            <button id="nextBtn">Next</button>
+    <button id="toggleRightPanelBtn" class="toggle-panel-btn">☰</button>
+    <div class="container" width="2048">
+        <div class="left">
+            <video id="videoPlayer" width="720" controls></video>
+            <div id="framesContainer" class="frames-container"></div>
         </div>
-        <div class="nav">
-            <label for="qidInput">Go to question (ID):</label>
-            <input type="text" id="qidInput">
-            <button id="gotoBtn">Go</button>
+        <div class="right" id="rightPanel">
+            <button id="closeRightPanelBtn" class="close-panel-btn">×</button>
+            <div id="completedCounter">Completed: 0/0</div>
+            <button id="toggleListBtn" style="float:right; margin-bottom:8px;">Show Question List</button>
+            <div id="questionListContainer" style="display:none;"></div>
+
+            <button id="toggleCorrectListBtn" style="float:right; margin-bottom:8px;">Show Correct/Incorrect
+                List</button>
+            <div id="correctListContainer" style="display:none;"></div>
+
+            <div id="questionBox"></div>
+            <div id="answerInfo"
+                style="display:none; padding: 8px; background-color: #e3f2fd; border-left: 4px solid #2196f3; margin: 8px 0; border-radius: 4px;">
+            </div>
+            <div id="choicesBox"></div>
+            <div class="actions">
+                <button id="backBtn">Back</button>
+                <button id="submitBtn">Submit</button>
+                <button id="nextBtn">Next</button>
+            </div>
+            <div class="nav">
+                <label for="qidInput">Go to question (ID):</label>
+                <input type="text" id="qidInput">
+                <button id="gotoBtn">Go</button>
+            </div>
+            <div id="status"></div>
         </div>
-        <div id="status"></div>
     </div>
-</div>
-<script src="script.js"></script>
+
+    <!-- Image Zoom Modal -->
+    <div id="imageModal" class="image-modal">
+        <span class="modal-close">&times;</span>
+        <img class="modal-content" id="modalImage">
+        <div class="modal-caption"></div>
+    </div>
+
+    <script src="script.js"></script>
 </body>
+
 </html>

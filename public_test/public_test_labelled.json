@@ -468,7 +468,8 @@
         "A. Phải",
         "B. Không phải"
       ],
-      "video_path": "public_test/videos/64d6dfbf_944_clip_004_0018_0026_Y.mp4"
+      "video_path": "public_test/videos/64d6dfbf_944_clip_004_0018_0026_Y.mp4",
+      "label": "A"
     },
     {
       "id": "testa_0043",
@@ -491,7 +492,8 @@
         "C. 3",
         "D. 4"
       ],
-      "video_path": "public_test/videos/64d6dfbf_944_clip_004_0018_0026_Y.mp4"
+      "video_path": "public_test/videos/64d6dfbf_944_clip_004_0018_0026_Y.mp4",
+      "label": "B"
     },
     {
       "id": "testa_0045",
@@ -512,7 +514,8 @@
         "C. 3",
         "D. 4"
       ],
-      "video_path": "public_test/videos/e7b7b4c6_944_clip_005_0026_0035_N.mp4"
+      "video_path": "public_test/videos/e7b7b4c6_944_clip_005_0026_0035_N.mp4",
+      "label": "A"
     },
     {
       "id": "testa_0047",
@@ -679,7 +682,8 @@
         "A. Đúng",
         "B. Sai"
       ],
-      "video_path": "public_test/videos/8b040f49_944_clip_014_0098_0103_Y.mp4"
+      "video_path": "public_test/videos/8b040f49_944_clip_014_0098_0103_Y.mp4",
+      "label": "B"
     },
     {
       "id": "testa_0062",
@@ -756,7 +760,8 @@
         "A. Có",
         "B. Không"
       ],
-      "video_path": "public_test/videos/48f9e3d0_944_clip_021_0153_0162_N.mp4"
+      "video_path": "public_test/videos/48f9e3d0_944_clip_021_0153_0162_N.mp4",
+      "label": "B"
     },
     {
       "id": "testa_0069",
@@ -897,7 +902,8 @@
         "A. Có",
         "B. Không"
       ],
-      "video_path": "public_test/videos/74273ca3_789_clip_007_0046_0054_Y.mp4"
+      "video_path": "public_test/videos/74273ca3_789_clip_007_0046_0054_Y.mp4",
+      "label": "B"
     },
     {
       "id": "testa_0082",
@@ -932,7 +938,8 @@
         "C. Xe tải, xe ba bánh",
         "D. Xe sơ-mi rơ-moó"
       ],
-      "video_path": "public_test/videos/c85aca46_789_clip_009_0063_0073_N.mp4"
+      "video_path": "public_test/videos/c85aca46_789_clip_009_0063_0073_N.mp4",
+      "label": "A"
     },
     {
       "id": "testa_0085",
@@ -965,7 +972,8 @@
         "C. Hạn chế trọng luợng xe",
         "D. Không có đáp án đúng"
       ],
-      "video_path": "public_test/videos/508ebad7_789_clip_010_0073_0083_Y.mp4"
+      "video_path": "public_test/videos/508ebad7_789_clip_010_0073_0083_Y.mp4",
+      "label": "A"
     },
     {
       "id": "testa_0088",
@@ -1018,7 +1026,8 @@
         "A. Có",
         "B. Không"
       ],
-      "video_path": "public_test/videos/7129cec7_865_clip_006_0047_0056_Y.mp4"
+      "video_path": "public_test/videos/7129cec7_865_clip_006_0047_0056_Y.mp4",
+      "label": "A"
     },
     {
       "id": "testa_0093",
@@ -1063,7 +1072,8 @@
         "C. Đi thẳng và rẽ trái",
         "D. Đi thẳng, rẽ phải và rẽ trái"
       ],
-      "video_path": "public_test/videos/52e2afd9_865_clip_010_0078_0088_Y.mp4"
+      "video_path": "public_test/videos/52e2afd9_865_clip_010_0078_0088_Y.mp4",
+      "label": "A"
     },
     {
       "id": "testa_0097",
@@ -3644,7 +3654,8 @@
         "C. Cầu Mỹ Thủy 3",
         "D. Cầu Sông Hồng"
       ],
-      "video_path": "public_test/videos/2720797d_801_clip_003_0015_0023_Y.mp4"
+      "video_path": "public_test/videos/2720797d_801_clip_003_0015_0023_Y.mp4",
+      "label": "C"
     },
     {
       "id": "testa_0325",
@@ -3715,7 +3726,8 @@
         "C. Xe khách, xe tải, xe container",
         "D. Xe khách, xe ba bánh, xe container"
       ],
-      "video_path": "public_test/videos/af88bdec_801_clip_008_0053_0060_Y.mp4"
+      "video_path": "public_test/videos/af88bdec_801_clip_008_0053_0060_Y.mp4",
+      "label": "C"
     },
     {
       "id": "testa_0331",
@@ -3786,7 +3798,8 @@
         "C. Biển cảnh báo",
         "D. Biển hiệu lệnh"
       ],
-      "video_path": "public_test/videos/3a3c563e_1000_clip_002_0006_0016_Y.mp4"
+      "video_path": "public_test/videos/3a3c563e_1000_clip_002_0006_0016_Y.mp4",
+      "label": "D"
     },
     {
       "id": "testa_0337",
@@ -3845,7 +3858,8 @@
         "C. Biển chỉ dẫn, biển báo phụ, biển cấm, biển hiệu lệnh",
         "D. Biển chỉ dẫn, biển cấm, biển hiệu lệnh"
       ],
-      "video_path": "public_test/videos/01f7c7ec_1000_clip_006_0040_0050_Y.mp4"
+      "video_path": "public_test/videos/01f7c7ec_1000_clip_006_0040_0050_Y.mp4",
+      "label": "D"
     },
     {
       "id": "testa_0342",
@@ -3916,7 +3930,8 @@
         "C. Biển chỉ dẫn, biển hiệu lệnh",
         "D. Chỉ có biển chỉ dẫn"
       ],
-      "video_path": "public_test/videos/92f5df7b_1000_clip_007_0037_0046_N.mp4"
+      "video_path": "public_test/videos/92f5df7b_1000_clip_007_0037_0046_N.mp4",
+      "label": "C"
     },
     {
       "id": "testa_0348",
@@ -3939,7 +3954,8 @@
         "C. 3",
         "D. 4"
       ],
-      "video_path": "public_test/videos/9e3d750d_1000_clip_008_0046_0060_Y.mp4"
+      "video_path": "public_test/videos/9e3d750d_1000_clip_008_0046_0060_Y.mp4",
+      "label": "B"
     },
     {
       "id": "testa_0350",
@@ -3998,7 +4014,8 @@
         "C. Biển hiệu lệnh",
         "D. Biển báo phụ"
       ],
-      "video_path": "public_test/videos/175ba98d_1000_clip_002_0008_0018_Y.mp4"
+      "video_path": "public_test/videos/175ba98d_1000_clip_002_0008_0018_Y.mp4",
+      "label": "D"
     },
     {
       "id": "testa_0355",
@@ -4033,7 +4050,8 @@
         "C. Biển cảnh báo",
         "D. Tất cả đều sai"
       ],
-      "video_path": "public_test/videos/74fd33d1_1000_clip_006_0043_0053_Y.mp4"
+      "video_path": "public_test/videos/74fd33d1_1000_clip_006_0043_0053_Y.mp4",
+      "label": "D"
     },
     {
       "id": "testa_0358",
@@ -4044,7 +4062,8 @@
         "C. Biển cấm",
         "D. Tất cả đều đúng"
       ],
-      "video_path": "public_test/videos/74fd33d1_1000_clip_006_0043_0053_Y.mp4"
+      "video_path": "public_test/videos/74fd33d1_1000_clip_006_0043_0053_Y.mp4",
+      "label": "D"
     },
     {
       "id": "testa_0359",
@@ -4283,7 +4302,8 @@
         "C. 3 biển",
         "D. Không có biển nào"
       ],
-      "video_path": "public_test/videos/abae4f43_1000_clip_003_0017_0022_Y.mp4"
+      "video_path": "public_test/videos/abae4f43_1000_clip_003_0017_0022_Y.mp4",
+      "label": "A"
     },
     {
       "id": "testa_0379",
@@ -4342,7 +4362,8 @@
         "C. 3 làn",
         "D. 4 làn"
       ],
-      "video_path": "public_test/videos/20500494_1000_clip_001_0000_0010_Y.mp4"
+      "video_path": "public_test/videos/20500494_1000_clip_001_0000_0010_Y.mp4",
+      "label": "B"
     },
     {
       "id": "testa_0384",
@@ -4353,7 +4374,8 @@
         "C. Cấm xe container, cấm đỗ xe ngày lẻ",
         "D. Cấm xe container, cấm đỗ xe"
       ],
-      "video_path": "public_test/videos/1f15c7b6_1000_clip_002_0010_0015_Y.mp4"
+      "video_path": "public_test/videos/1f15c7b6_1000_clip_002_0010_0015_Y.mp4",
+      "label": "B"
     },
     {
       "id": "testa_0385",
@@ -4364,7 +4386,8 @@
         "C. 3",
         "D. Không được phép di chuyển"
       ],
-      "video_path": "public_test/videos/1f15c7b6_1000_clip_002_0010_0015_Y.mp4"
+      "video_path": "public_test/videos/1f15c7b6_1000_clip_002_0010_0015_Y.mp4",
+      "label": "A"
     },
     {
       "id": "testa_0386",
@@ -4483,7 +4506,8 @@
         "C. 4",
         "D. 5"
       ],
-      "video_path": "public_test/videos/92ca525a_1000_clip_003_0015_0023_Y.mp4"
+      "video_path": "public_test/videos/92ca525a_1000_clip_003_0015_0023_Y.mp4",
+      "label": "B"
     },
     {
       "id": "testa_0396",
@@ -4530,7 +4554,8 @@
         "C. 4",
         "D. 5"
       ],
-      "video_path": "public_test/videos/533f5a72_1000_clip_002_0009_0016_Y.mp4"
+      "video_path": "public_test/videos/533f5a72_1000_clip_002_0009_0016_Y.mp4",
+      "label": "B"
     },
     {
       "id": "testa_0400",
